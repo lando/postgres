@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.6.1 - [December 12, 2026](https://github.com/lando/postgres/releases/tag/v1.6.1)
+
 * Updated bundled `lodash` from `4.17.21` to `4.17.23`
 
 ## v1.6.0 - [September 8, 2025](https://github.com/lando/postgres/releases/tag/v1.6.0)
